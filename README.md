@@ -23,17 +23,17 @@
 
 ---
 
-## 二、完全没基础？按这个顺序走
+## 二、推荐起步顺序
 
 1. **先认路**：读 `docs/01`，挑 [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) 前 6 节课，知道大模型、提示词、RAG、Agent 分别是什么。
 2. **先跑起来**：按 `docs/04` 装 [ollama](https://github.com/ollama/ollama)，在自己电脑上跑一个模型，先建立"我能动手"的感觉。
-3. **做第一个能给别人看的东西**：`docs/03` 的 [ragflow](https://github.com/infiniflow/ragflow) 或 [open-webui](https://github.com/open-webui/open-webui)，上传自己的资料，做成语料问答。
+3. **做第一个能给别人看的东西**：`docs/03` 的 [ragflow](https://github.com/infiniflow/ragflow) 或 [open-webui](https://github.com/open-webui/open-webui)，上传自己的资料，做成资料问答。
 4. **想碰模型内部**：`docs/05` 用 [LlamaFactory](https://github.com/hiyouga/LlamaFactory) 微调一个小模型（借/租一张 GPU）。
 5. **想做成多模态作品**：`docs/06`、`docs/07`、`docs/08` 里挑一个方向做小工具。
 
 ---
 
-## 三、给招聘方看的三个作品方向（建议做 2~3 个）
+## 三、三个实战方向（建议做 2~3 个）
 
 | 作品 | 用到哪些开源项目 | 能体现什么 |
 |---|---|---|
